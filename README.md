@@ -38,12 +38,12 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| jabcho7 | https://github.com/jabcho7/web-final/pull/2 |
+| jsaen1904 | https://github.com/jsaen1904/web-final/pull/1 | o
 | yeirmkim | https://github.com/YeirmKim/web-final/pull/2 | o
 | imzero281 | https://github.com/imzero281/web-final/pull/4 | o
 | hywoo325 | https://github.com/hywoo325/web-final/pull/3 | o
 | faraaaway | https://github.com/faraaaway/web-final/pull/5 | o
-| 2651017 | https://github.com/2651017/web-final/pull/2 |
+| 2651017 | https://github.com/2651017/web-final/pull/2 | o
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
@@ -51,6 +51,7 @@
 |---|---|---|
 | imzero281 | 옷씨 | https://github.com/chob334-cpu/web-final/pull/1 |
 | hywoo325 | 대전 탐방 | https://github.com/chob334-cpu/web-final/pull/2 |
+| 2651017 | 영화 OST·테마곡 및 문화예술공연 찾기 |  https://github.com/chob334-cpu/web-final/pull/6 |
 
 
 ## 첫 사용자 의견과 고친 것
