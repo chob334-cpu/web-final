@@ -8,5 +8,6 @@ const CONFIG = {
     { id: "imzero281", name: "옷씨" },
     { id: "hywoo325", name: "대전 탐방" },
     { id: "2651017", name: "영화 OST·테마곡 및 문화예술공연 찾기"},
+    { id: "03hyunseok04-crypto", name: "일석이조" },
   ]
 };
