@@ -52,6 +52,8 @@
 | imzero281 | 옷씨 | https://github.com/chob334-cpu/web-final/pull/1 |
 | hywoo325 | 대전 탐방 | https://github.com/chob334-cpu/web-final/pull/2 |
 | 2651017 | 영화 OST·테마곡 및 문화예술공연 찾기 |  https://github.com/chob334-cpu/web-final/pull/6 |
+| 03hyunseok04-crypto | 일석이조 | https://github.com/chob334-cpu/web-final/pull/7 |
+| jabcho7 | 근처 영화관 조회 | https://github.com/chob334-cpu/web-final/pull/8 |
 
 
 ## 첫 사용자 의견과 고친 것
